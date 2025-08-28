@@ -42,7 +42,7 @@ function Login() {
               <input type="checkbox" className="w-4 h-4 accent-white/70" />
               Remember Me
             </label>
-            <a href="#" className="text-white/80 hover:text-white underline">
+            <a href="#" className="text-white/80 hover:text-[#EC3D24] underline">
               Forgot Password?
             </a>
           </div>
